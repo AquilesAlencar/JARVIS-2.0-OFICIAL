@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>JARVIS 2.0</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><span class="core"></span><div><strong>JARVIS 2.0</strong><small>ASSISTENTE PESSOAL</small></div></div>
+      <div class="status"><i></i><span id="status">SISTEMA ONLINE</span></div>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">INTERFACE DE CONTROLE</p>
+      <h1>À disposição,<br><span>senhor Aquiles.</span></h1>
+      <p class="sub">Central de comandos e assistência.</p>
+      <div class="orb-wrap"><div class="orb"><div class="orb-inner"></div></div></div>
+      <div class="clock" id="clock">--:--:--</div>
+      <div class="date" id="date"></div>
+    </section>
+    <section class="console">
+      <div class="console-head"><span>TERMINAL DE COMANDO</span><span class="live">● AO VIVO</span></div>
+      <div class="messages" id="messages"><p class="system">JARVIS: Sistemas inicializados. Como posso ajudar?</p></div>
+      <form id="command-form">
+        <input id="command" autocomplete="off" placeholder="Digite um comando..." aria-label="Digite um comando">
+        <button type="submit">ENVIAR</button>
+      </form>
+      <button class="mic" id="mic" type="button">◉ &nbsp; FALAR COM JARVIS</button>
+      <p class="hint">O reconhecimento de voz depende da compatibilidade e da permissão do navegador.</p>
+    </section>
+    <footer>JARVIS 2.0 <span>•</span> INTERFACE WEB</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
